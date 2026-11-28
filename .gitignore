@@ -1,0 +1,47 @@
+# ---------- Gradle ----------
+.gradle/
+build/
+local.properties
+
+# ---------- Android / IntelliJ ----------
+*.iml
+.idea/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+output.json
+app/release/
+.fleet/
+.navigation/
+*.hprof
+
+# ---------- 签名密钥：绝对不要入库 ----------
+*.jks
+*.keystore
+key.properties
+keystore.properties
+
+# ---------- 本地工作笔记（不入库） ----------
+# .workbuddy/tools/ 里的辅助脚本仍会入库，DEV_NOTES.md 里有引用
+.workbuddy/memory/
+
+# ---------- 辅助脚本 / Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---------- 系统 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 其它 ----------
+*.log
+*.orig
+*.rej
